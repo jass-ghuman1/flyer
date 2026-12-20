@@ -174,3 +174,6 @@ body.has-rain .login-card h1 {
 @media (prefers-reduced-motion: reduce) {
   .rain-glow, body.has-rain .panel, body.has-rain .topbar .brand { animation: none; }
 }
+
+/* Keyboard navigation includes links and custom focusable controls, not just form fields. */
+a[href]:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
